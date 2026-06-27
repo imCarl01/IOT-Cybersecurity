@@ -4,7 +4,7 @@ import {
   Tooltip, ResponsiveContainer, Cell
 } from 'recharts';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://iot-cybersecurity.onrender.com' || 'http://localhost:5000/api';
 
 const TYPE_COLORS = {
   router: '#1A0BBE', meter: '#37F25D', sensor: '#8A5DEE',
