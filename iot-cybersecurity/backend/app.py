@@ -16,7 +16,7 @@ from collections import deque
 from datetime import datetime
 
 app = Flask(__name__)
-CORS(app)
+CORS(app, origins="*", allow_headers=["Content-Type"], methods=["GET", "POST", "OPTIONS"])
 
 # ─── Global simulation state ──────────────────────────────────────────────────
 state = {
